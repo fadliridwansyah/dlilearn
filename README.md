@@ -159,9 +159,6 @@ Option B — deploy to your web server (Apache/Nginx) and serve the built assets
 
 ## 9. Documentation images
 
-- Login  
-  ![Login Page](documentations/login.jpeg)
-
 - Student Dashboard  
   ![Student Dashboard Page](documentations/dashboard-siswa.jpeg)
 
